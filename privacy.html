@@ -23,7 +23,7 @@
 
     <article class="card">
       <h1>Privacy Policy</h1>
-      <p class="meta">Sortories · Last updated: December 1, 2026</p>
+      <p class="meta">Sortories · Last updated: December 8, 2026</p>
 
       <p>Sortories (“the app”) is a photo and video sorting app for iPhone and iPad, made by an independent developer,
         Pavel Puker. In short: <strong>Sortories does not collect any data.</strong> It has no account, no server and no
@@ -58,18 +58,30 @@
 
       <h2 id="google-drive">Google Drive</h2>
       <p><em>Google Drive support comes in a future version of Sortories; this section describes how it will work.</em></p>
-      <p>If you connect a Google account, Sortories asks for access to your Google Drive so it can list your folders,
-        show your photos and videos, move or copy them into the folders you choose, create folders, upload files you
-        sort into Drive, and move items to the Drive Trash when you finish a sort and confirm. Sortories works only with
-        photos and videos: it does not open your documents, change sharing or permissions, or use Shared drives.</p>
-      <p>This happens directly between your device and Google. No Google user data is sent to, or stored on, any server
-        of ours, it is not shared with anyone, and it is not used for advertising, analytics or to train any model.
-        Photos and videos are downloaded only to show them while you sort: the copies are kept in the app's cache on
-        your device and deleted when you leave Google Drive in the app or disconnect the account. Your
-        Google sign-in token is stored in the iOS Keychain on your device. Sortories also reads your Google account's
-        name and email address to show which account is connected.</p>
-      <p>You can disconnect a Google account in the app at any time, which revokes Sortories' access, or remove access
-        at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+      <p>Connecting a Google account is optional. Sortories asks for access only when you choose Google Drive in the app.</p>
+      <ul>
+        <li><strong>Data Sortories accesses.</strong> Your Google account's name and email address, to show which account is
+          connected. In your Google Drive: the names of your folders, the names, sizes and dates of the files in folders you
+          open, and the contents of the photos and videos you view or sort. Sortories works only with photos and videos: it
+          does not open your documents, change sharing or permissions, or use Shared drives.</li>
+        <li><strong>How it is used.</strong> Only to provide the sorting you ask for: to list your folders, show your photos
+          and videos, move or copy them into the folders you choose, create folders, upload files you sort into Drive, and
+          move the “To delete” folder to the Drive Trash when you finish a sort and confirm.</li>
+        <li><strong>Sharing and transfer.</strong> Google user data is not shared with, sold or transferred to anyone. It goes
+          only between your device and Google: it is never sent to, or stored on, a server of ours, and it is not used for
+          advertising, analytics, or to develop, improve or train any AI or machine-learning model.</li>
+        <li><strong>Protection.</strong> All connections to Google use encrypted HTTPS. Your Google sign-in token is stored in
+          the iOS Keychain on this device only. Photos and videos downloaded for viewing stay inside the app's own storage on
+          your device, protected by iOS.</li>
+        <li><strong>Retention and deletion.</strong> Downloaded photos and videos are kept in the app's cache only while you
+          sort: they are deleted when you leave Google Drive in the app, when you disconnect the account, or at the next app
+          launch. Your account's name and email are kept on your device until you disconnect the account. The names and IDs of
+          Drive folders you add to a sort are kept on your device with that saved sort, until you delete the sort or the app. Disconnecting the account in the app revokes
+          Sortories' access at Google and deletes the sign-in token and the downloaded copies from your device. You can also
+          remove access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+          Deleting the app removes everything it stored, except the Keychain token, which iOS keeps; disconnect first or
+          remove access at the link above to revoke it.</li>
+      </ul>
       <p>Sortories' use and transfer of information received from Google APIs adheres to the
         <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
         including the Limited Use requirements.</p>

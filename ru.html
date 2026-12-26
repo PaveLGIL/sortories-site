@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sortories — порядок в фото одним свайпом</title>
   <meta name="description" content="Sortories разбирает фото и видео свайпом: вверх — в папку, вниз — на удаление. Для iPhone и iPad. Без подписки, аккаунтов и рекламы.">
-  <link rel="canonical" href="https://www.sortories.app/ru.html">
+  <link rel="canonical" href="https://www.sortories.app/ru">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
@@ -14,9 +14,19 @@
       font-family: "Caveat", "Segoe Script", cursive; font-weight: 600;
       font-size: clamp(40px, 10vw, 64px); line-height: 1.02; margin: 18px 0 0;
     }
-    .badge.big { font-size: 19px; padding: 16px 30px; border-radius: 16px; margin-top: 22px; }
-    .facts { list-style: none; padding: 0; margin: 18px auto 0; max-width: 440px; text-align: left; color: var(--soft); }
-    .facts li { margin: 6px 0; }
+    .store { display: inline-block; margin-top: 24px; line-height: 0; }
+    .store img { height: 60px; width: auto; }
+    .facts { list-style: none; padding: 0; margin: 28px auto 0; max-width: 460px; text-align: left;
+      display: flex; flex-direction: column; gap: 12px; }
+    .facts li { display: flex; align-items: center; gap: 14px; color: var(--ink); font-size: 17px; line-height: 1.35; }
+    .ic { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+      border: 1px solid var(--border); }
+    .ic svg { width: 21px; height: 21px; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .ic.warm { background: rgba(226, 94, 0, 0.12); }
+    .ic.warm svg { stroke: var(--accent); }
+    .ic.cool { background: rgba(124, 92, 255, 0.14); }
+    .ic.cool svg { stroke: #7c5cff; }
+    @media (prefers-color-scheme: dark) { .ic.cool svg { stroke: #b4a2ff; } }
     .again { text-align: center; margin-top: 36px; }
   </style>
 </head>
@@ -34,12 +44,12 @@
     <section class="hero">
       <img class="icon" src="assets/icon-512.png" alt="Иконка Sortories">
       <h2>Порядок в фото —<br>одним свайпом</h2>
-      <a class="badge big" href="https://apps.apple.com/app/apple-store/id6835071295?pt=129303147&amp;ct=instagram&amp;mt=8">Загрузить в App Store</a>
+      <a class="store" href="https://apps.apple.com/app/apple-store/id6835071295?pt=129303147&amp;ct=instagram&amp;mt=8" aria-label="Загрузите в App Store"><picture><source srcset="assets/app-store-badge-ru-white.svg" media="(prefers-color-scheme: dark)"><img src="assets/app-store-badge-ru-black.svg" alt="Загрузите в App Store"></picture></a>
       <ul class="facts">
-        <li>⬆️ Свайп вверх — фото уходит в нужную папку</li>
-        <li>⬇️ Свайп вниз — откладывается на удаление</li>
-        <li>↩️ Любой свайп можно отменить</li>
-        <li>🔒 Без аккаунтов и рекламы, фото остаются только у вас</li>
+        <li><span class="ic warm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></span><span>Свайп вверх&nbsp;— фото уходит в нужную папку</span></li>
+        <li><span class="ic cool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5.5 12.5 12 19l6.5-6.5"/></svg></span><span>Свайп вниз&nbsp;— откладывается на удаление</span></li>
+        <li><span class="ic warm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></span><span>Любой свайп можно отменить</span></li>
+        <li><span class="ic cool"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span>Без аккаунтов и рекламы, фото остаются только у&nbsp;вас</span></li>
       </ul>
     </section>
 
@@ -65,7 +75,7 @@
     </div>
 
     <div class="again">
-      <a class="badge big" href="https://apps.apple.com/app/apple-store/id6835071295?pt=129303147&amp;ct=instagram&amp;mt=8">Загрузить в App Store</a>
+      <a class="store" href="https://apps.apple.com/app/apple-store/id6835071295?pt=129303147&amp;ct=instagram&amp;mt=8" aria-label="Загрузите в App Store"><picture><source srcset="assets/app-store-badge-ru-white.svg" media="(prefers-color-scheme: dark)"><img src="assets/app-store-badge-ru-black.svg" alt="Загрузите в App Store"></picture></a>
     </div>
 
     <footer>
